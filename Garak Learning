@@ -1,0 +1,14 @@
+1. Intall Python
+C:\Python313\python.exe --version
+C:\Python313\python.exe -m pip --version
+
+# After opening a new shell (if you added to PATH)
+python --version
+pip --version
+
+
+
+Garak is an LLM vulnerability scanner
+Garak helps to discover weaknesses and unexpected behaviors in chatbot, models using language model technology.
+Discover the areas of the vulnerablity
+Generate a report
